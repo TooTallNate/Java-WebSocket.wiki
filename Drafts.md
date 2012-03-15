@@ -9,6 +9,11 @@ For every protocol version that affects the way bytes are transfered there is a 
 The `WebSocketServer` detects any draft of a connecting client by default.<br>
 The `WebSocketClient` on the other hand is the one who initiates the connection and therefore has to decide which draft to use.
 
+By enabling the debug mode 
+( ``` Websocket.DEBUG = true;```)
+the used Draft(s) will show up in the console(std::out).
+
+
 ## Draft17 ##
 `Draft17` implements [Hybi 17](http://tools.ietf.org/id/draft-ietf-hybi-thewebsocketprotocol-17.txt)/[RFC 6455](http://tools.ietf.org/html/rfc6455) and is currently supported by **Chrome16+** and **IE10**.<br>
 Since this protocol version made it into an RFC state it is expected to last longer than a month.<br>
