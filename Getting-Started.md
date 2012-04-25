@@ -25,13 +25,12 @@ import java.net.InetSocketAddress;
 
 import org.java_websocket.WebSocket;
 import org.java_websocket.WebSocketServer;
-import org.java_websocket.drafts.Draft;
 import org.java_websocket.handshake.ClientHandshake;
 
 public class SimpleServer extends WebSocketServer {
 
-	public SimpleServer( InetSocketAddress address , Draft draft ) {
-		super( address, draft );
+	public SimpleServer( InetSocketAddress address ) {
+		super( address );
 	}
 
 	@Override
@@ -41,7 +40,7 @@ public class SimpleServer extends WebSocketServer {
 
 	@Override
 	public void onClose( WebSocket conn, int code, String reason, boolean remote ) {
-		System.out.println( "closed CopyOnWriteArraySe to " + conn.getRemoteSocketAddress() + " with exit code " + code + " additional info: " + reason );
+		System.out.println( "closed " + conn.getRemoteSocketAddress() + " with exit code " + code + " additional info: " + reason );
 	}
 
 	@Override
@@ -55,7 +54,6 @@ public class SimpleServer extends WebSocketServer {
 	}
 
 }
-
 ```
 
 TheClient
@@ -65,9 +63,11 @@ Example
 
 ```java
 import java.net.URI;
+import java.net.URISyntaxException;
 
 import org.java_websocket.WebSocketClient;
 import org.java_websocket.drafts.Draft;
+import org.java_websocket.drafts.Draft_10;
 import org.java_websocket.handshake.ServerHandshake;
 
 public class EmptyClient extends WebSocketClient {
@@ -96,5 +96,11 @@ public class EmptyClient extends WebSocketClient {
 	public void onError( Exception ex ) {
 	}
 
+	public static void main( String[] args ) throws URISyntaxException {
+		EmptyClient c = new EmptyClient( new URI( "ws://localhost:8887" ), new Draft_10() );
+		c.connect();
+	}
+
 }
+
 ```
