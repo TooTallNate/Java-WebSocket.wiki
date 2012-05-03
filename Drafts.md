@@ -4,7 +4,7 @@ Drafts
 ## Basics ##
 
 The WebSocket protocol has been evolving since 2009. The different specifications have different features which are incompatible with each other.<br>
-For every protocol version that affects the way bytes are transfered there is a corresponding class derived from `Draft`. The protocol version implementaions will be referenced to as drafts from now onwards.<br>
+*For every protocol version that affects the way bytes are transfered there is a corresponding class* derived from `Draft`. The protocol version implementaions will be referenced to as drafts from now onwards.<br>
 
 The `WebSocketServer` detects any draft of a connecting client by default.<br>
 The `WebSocketClient` on the other hand is the one who initiates the connection and therefore has to decide which draft to use.
