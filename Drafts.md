@@ -10,7 +10,7 @@ The `WebSocketServer` detects any draft of a connecting client by default.<br>
 The `WebSocketClient` on the other hand is the one who initiates the connection and therefore has to decide which draft to use.
 
 By enabling the debug mode 
-( ``` Websocket.DEBUG = true;```)
+( ``` WebsocketImpl.DEBUG = true;```)
 the used Draft(s) will show up in the console(std::out).
 
 
