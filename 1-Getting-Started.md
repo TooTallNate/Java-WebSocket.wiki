@@ -12,10 +12,7 @@ These methods are
 
 
 
-The Server
-==========
-Example
--------
+## Server Example
 
 ```java
 import java.net.InetSocketAddress;
@@ -60,10 +57,7 @@ public class SimpleServer extends WebSocketServer {
 }
 ```
 
-TheClient
-=========
-Example
--------
+## Client Example
 
 ```java
 import java.net.URI;
