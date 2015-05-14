@@ -48,6 +48,6 @@
       * 2.6.1 [DefaultSSLWebSocketServerFactory](https://github.com/TooTallNate/Java-WebSocket/wiki/Server#defaultsslwebsocketserverfactory)
       * 2.6.2 [DefaultWebSocketServerFactory](https://github.com/TooTallNate/Java-WebSocket/wiki/Server#defaultwebsocketserverfactory)
       * 2.6.3 [WebSocketServer](https://github.com/TooTallNate/Java-WebSocket/wiki/Server#websocketserver)
-    * 2.7 [util](https://github.com/TooTallNate/Java-WebSocket/wiki/Util)
+    * 2.7 [util](https://github.com/TooTallNate/Java-WebSocket/wiki/Util#overview)
       * 2.7.1 [Base64](https://github.com/TooTallNate/Java-WebSocket/wiki/Util#base64)
       * 2.7.2 [Charsetfunctions](https://github.com/TooTallNate/Java-WebSocket/wiki/Util#charsetfunctions)
