@@ -1,4 +1,5 @@
 # Overview
+HTTP handshakes are used to negotiate the parameters of the connection.
 
 ### ClientHandshake
 Unknown
