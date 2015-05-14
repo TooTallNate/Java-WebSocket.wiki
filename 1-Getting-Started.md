@@ -1,4 +1,4 @@
-This aricle is incomplete. 
+This article is incomplete. 
 
 Introduction
 ============
