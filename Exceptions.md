@@ -13,7 +13,7 @@ Unknown
 ### InvalidHandshakeException
 Unknown
 
-## LimitExedeedException
+### LimitExedeedException
 Unknown
 
 ### NotSendableException
