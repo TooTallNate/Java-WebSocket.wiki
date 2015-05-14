@@ -1,5 +1,5 @@
 # Overview
-Framing is used to send text and binary data.
+Frames can be parts or all of a text or binary data message.
 
 ### CloseFrame
 Unknown
