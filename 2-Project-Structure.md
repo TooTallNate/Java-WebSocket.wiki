@@ -1,16 +1,16 @@
 * AutobahnServerTest
 * AutobahnClientTest
 * org
- * java_websocket
-    * AbstractWrappedByteChannel
-    * SSLSocketChannel2
-    * SocketChannelIOHelper
-    * WebSocket
-    * WebSocketAdapter
-    * WebSocketFactory
-    * WebSocketImpl
-    * WebSocketListener
-    * WrappedByteChannel
+ * [java_websocket](https://github.com/TooTallNate/Java-WebSocket/wiki/Base#overview)
+    * [AbstractWrappedByteChannel](https://github.com/TooTallNate/Java-WebSocket/wiki/Base#abstractwrappedbytechannel)
+    * [SSLSocketChannel2](https://github.com/TooTallNate/Java-WebSocket/wiki/Base#sslsocketchannel2)
+    * [SocketChannelIOHelper](https://github.com/TooTallNate/Java-WebSocket/wiki/Base#socketchanneliohelper)
+    * [WebSocket](https://github.com/TooTallNate/Java-WebSocket/wiki/Base#websocket)
+    * [WebSocketAdapter](https://github.com/TooTallNate/Java-WebSocket/wiki/Base#websocketadapter)
+    * [WebSocketFactory](https://github.com/TooTallNate/Java-WebSocket/wiki/Base#websocketfactory)
+    * [WebSocketImpl](https://github.com/TooTallNate/Java-WebSocket/wiki/Base#websocketimpl)
+    * [WebSocketListener](https://github.com/TooTallNate/Java-WebSocket/wiki/Base#websocketlistener)
+    * [WrappedByteChannel](https://github.com/TooTallNate/Java-WebSocket/wiki/Base#wrappedbytechannel)
     * 2.1 [client](https://github.com/TooTallNate/Java-WebSocket/wiki/Client#overview)
       * 2.1.1 [AbstractClientProxyChannel](https://github.com/TooTallNate/Java-WebSocket/wiki/Client#abstractclientproxychannel)
       * 2.1.2 [WebSocketClient](https://github.com/TooTallNate/Java-WebSocket/wiki/Client#websocketclient)
