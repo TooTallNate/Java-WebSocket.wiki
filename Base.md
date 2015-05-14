@@ -1,7 +1,7 @@
 # Overview
 
 ### AbstractWrappedByteChannel
-Unknown
+Not being used anywhere. Mark for deletion?
 
 ### SSLSocketChannel2
 Unknown
