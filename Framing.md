@@ -25,7 +25,7 @@ This interface provides the implementation for a frame.
 9 - Ping Frame
 10 - Pong Frame
 
-**Missing Method** it is recommended that a new method be introduced to identify payload length. [Draft_10](https://github.com/TooTallNate/Java-WebSocket/wiki/Drafts#draft10) already has payload length. Payload length utilises bits 9-15. If payload length is 0-125 then the method should return the length. If the payload length is 126 then the method should read the following 16 bits and return the 16-bit unsigned integer they contain. If the payload length is 127 then the method should read the following 64 bits and return the 64-bit unsigned integer they contain.
+**Missing Method** it is recommended that a new method be introduced to identify payload length. [Draft_10](https://github.com/TooTallNate/Java-WebSocket/wiki/Drafts#draft10) already has payload length inside **translateSingleFrame** method. Payload length utilises bits 9-15. If payload length is 0-125 then the method should return the length. If the payload length is 126 then the method should read the following 16 bits and return the 16-bit unsigned integer they contain. If the payload length is 127 then the method should read the following 64 bits and return the 64-bit unsigned integer they contain.
 
 **getPayloadData()** is used to get the payload data from bit 80 onwards.
 
