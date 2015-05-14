@@ -49,5 +49,5 @@
       * 2.6.2 DefaultWebSocketServerFactory
       * 2.6.3 WebSocketServer
     * 2.7 [util](https://github.com/TooTallNate/Java-WebSocket/wiki/Util)
-      * 2.7.1 [Base64](https://github.com/TooTallNate/Java-WebSocket/wiki/Base64)
-      * 2.7.2 [Charsetfunctions](https://github.com/TooTallNate/Java-WebSocket/wiki/Charsetfunctions)
+      * 2.7.1 [Base64](https://github.com/TooTallNate/Java-WebSocket/wiki/Util#base64)
+      * 2.7.2 [Charsetfunctions](https://github.com/TooTallNate/Java-WebSocket/wiki/Util#charsetfunctions)
