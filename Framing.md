@@ -29,5 +29,7 @@ This interface provides the implementation for a frame.
 
 **getPayloadData()** is used to get the payload data from bit 80 onwards.
 
+**append( Framedata nextframe )** is used to append another frame to the message. The maximum size for a single frame is _18,446,744,073,709,551,615 bytes_ but each frame implementation can handle this differently.
+
 ### FramedataImpl1
 Unknown
