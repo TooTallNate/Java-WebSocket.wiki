@@ -1,4 +1,5 @@
 # Overview
+Framing is used to send text and binary data.
 
 ### CloseFrame
 Unknown
