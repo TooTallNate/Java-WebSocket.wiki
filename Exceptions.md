@@ -1,23 +1,23 @@
 # Overview
 All exceptions are serializable.
 
-## IncompleteHandshakeException
+### IncompleteHandshakeException
 Unknown
 
-## InvalidDataException
+### InvalidDataException
 Unknown
 
-## InvalidFrameException
+### InvalidFrameException
 Unknown
 
-## InvalidHandshakeException
+### InvalidHandshakeException
 Unknown
 
 ## LimitExedeedException
 Unknown
 
-## NotSendableException
+### NotSendableException
 Unknown
 
-## WebsocketNotConnectedException
+### WebsocketNotConnectedException
 Unknown
