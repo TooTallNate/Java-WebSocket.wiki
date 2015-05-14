@@ -1,7 +1,7 @@
 # Overview
 
-## AbstractClientProxyChannel
+### AbstractClientProxyChannel
 Currently not being used anywhere
 
-## WebSocketClient
+### WebSocketClient
 Currently only being used in client example
