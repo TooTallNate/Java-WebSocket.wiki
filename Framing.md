@@ -1,5 +1,5 @@
 # Overview
-Frames can be parts or all of a text or binary data message that is sent from a client or server.
+Frames can be parts or all of a text or binary data message that is sent from a client or server. This package contains classes that provide the frame implementation.
 
 ### CloseFrame
 Unknown
