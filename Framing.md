@@ -15,7 +15,7 @@ This interface provides the layout of a frame.
 
 **isFin()** represents the first bit in the frame which marks the frame as the final or non-final frame of a message. Messages are made up of one or more frames.
 
-**getTransferredMasked()** is the 8th bit and is used to determine if the clients payload is masked. Masking payloads is used to prevent proxy cache poisoning attacks. The 32-bit value taken from the frame header that masks the payload is placed between bits 48-80.
+**getTransferredMasked()** is the 8th bit in the frame and is used to determine if the clients payload is masked. Masking payloads is used to prevent proxy cache poisoning attacks. The 32-bit value taken from the frame header that masks the payload is placed between bits 48-80.
 
 **getOpcode()** are bits 3-7 and is used to determine the type of data that the frame is sending.
 0 - Continuation Frame
