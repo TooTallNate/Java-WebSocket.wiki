@@ -11,7 +11,7 @@ Unknown
 Unknown
 
 ### Framedata
-This interface provides the implementation for a frame.
+This interface provides the layout of a frame.
 
 **isFin()** represents the first bit in the frame which marks the frame as the final or non-final frame of a message. Messages are made up of multiple frames.
 
