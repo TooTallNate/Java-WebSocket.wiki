@@ -1,6 +1,6 @@
 You will need to install the test suite from
 
-[http://autobahn.ws/]()
+[http://autobahn.ws/](http://autobahn.ws/)
 
 and the use the following classes from the example folder
 
