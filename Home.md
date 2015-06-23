@@ -95,7 +95,7 @@ public class EmptyClient extends WebSocketClient {
 
 	@Override
 	public void onError(Exception ex) {
-		System.err.println("an error occured:" + ex);
+		System.err.println("an error occurred:" + ex);
 	}
 
 	public static void main(String[] args) throws URISyntaxException {		
