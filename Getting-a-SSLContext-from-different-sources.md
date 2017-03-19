@@ -4,7 +4,8 @@ A SSLContext is used to secure your websocket connection.
 
 # Getting a SSLContext using a keystore
 
-`/**
+`
+/**
      * Method which returns a SSLContext from a keystore or null if an exception occurred
      *
      * @return a valid SSLContext or null if an error occurred
@@ -38,7 +39,8 @@ A SSLContext is used to secure your websocket connection.
 `
 
 # Getting a SSLContext a Let's encrypt certificate
-`     /**
+`     
+/**
      * Method which returns a SSLContext from a Let's encrypt or null if an exception occurred
      *
      * @return a valid SSLContext or null if an error occurred
