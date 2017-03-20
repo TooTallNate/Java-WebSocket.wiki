@@ -1,10 +1,10 @@
 # Introduction
 
-A SSLContext is used to secure your websocket connection.
+A `SSLContext` is used to secure your websocket connection.
 
 # Secure a websocket connection
 
-To secure your connection, you have to add the following lines to your `WebsocketServer` class.
+To secure your connection, e.g. to use a websocket-connection on a https site, you have to add the following lines to your `WebsocketServer` class.
 
 	SSLContext sslContext = <method>;
 	if (sslContext != null) {
@@ -13,7 +13,17 @@ To secure your connection, you have to add the following lines to your `Websocke
 
 Please choose from one of the following examples provided.
 
+I (marci4) check for `null` just because this indicates that there was an error creating an `SSLContext`.
+
+If you found another way to implement this, feel free to share it with us.
+
 # Getting a SSLContext using a keystore
+
+Credits to bendem on [github.com](https://github.com/TooTallNate/Java-WebSocket/issues/415#issuecomment-287466174) for sharing his code.
+
+You can find an example how to generate your keystore [here](https://gist.github.com/bendem/7548d3dd2b2869e2d4ef).
+
+_Please adjust the variables `keystore`, `storePassword` and `keyPassword` accordingly._
 
 	/**
 	* Method which returns a SSLContext from a keystore or null if an exception occurred
@@ -47,7 +57,14 @@ Please choose from one of the following examples provided.
 	}
 
 
-# Getting a SSLContext a Let's encrypt certificate
+# Getting a SSLContext using a Let’s Encrypt certificate
+
+w
+
+Credits to Ryan on [stackoverflow.com](http://stackoverflow.com/a/12514888) for sharing his code. I (marci4) modified it a bit for my needs!
+
+_Please adjust the variables `pathTo` and `keyPassword` accordingly._
+
 	/**
 	* Method which returns a SSLContext from a Let's encrypt or null if an exception occurred
 	*
