@@ -11,7 +11,7 @@ By enabling the debug mode
 the used Draft(s) will show up in the console(std::out).
 
 ### Draft
-Unknown
+`Draft` is the base class for everything of a websocket specification which is not common such as the way the handshake is read or frames are transfered.
 
 ### Draft10
 `Draft10` implements [Hybi 10](http://tools.ietf.org/id/draft-ietf-hybi-thewebsocketprotocol-10.txt).
