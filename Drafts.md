@@ -20,7 +20,7 @@ This draft is supported by **Chrome15** and **Firefox6-9**.
 ### Draft17
 `Draft17` implements [Hybi 17](http://tools.ietf.org/id/draft-ietf-hybi-thewebsocketprotocol-17.txt)/[RFC 6455](http://tools.ietf.org/html/rfc6455) and is currently supported by **Chrome16+** and **IE10**.<br>
 Since this protocol version made it into an RFC state it is expected to last longer than a month.<br>
-Sooner or later most/all browsers will probably upgrade to support this draft.
+**This is the recommended draft when you want to use a browser as a websocket client.**
 
 ### Draft75
 `Draft75` implements [Hixie 75](http://tools.ietf.org/id/draft-hixie-thewebsocketprotocol-75.txt).<br>
