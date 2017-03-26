@@ -1,6 +1,6 @@
 ## Introduction
 
-As specified in RFC 6455 it is possible to define your own subprotocol for your websocket connection.
+As specified in [RFC 6455](https://tools.ietf.org/html/rfc6455#section-11.3.4) it is possible to define your own subprotocol for your websocket connection.
 
 Right now this project intentionally does not support subprotocols out of the box.
 
