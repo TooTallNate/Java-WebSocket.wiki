@@ -65,7 +65,7 @@ import java.net.URISyntaxException;
 
 import org.java_websocket.client.WebSocketClient;
 import org.java_websocket.drafts.Draft;
-import org.java_websocket.drafts.Draft_10;
+import org.java_websocket.drafts.Draft_17;
 import org.java_websocket.handshake.ServerHandshake;
 
 public class EmptyClient extends WebSocketClient {
@@ -99,7 +99,7 @@ public class EmptyClient extends WebSocketClient {
 	}
 
 	public static void main(String[] args) throws URISyntaxException {		
-		WebSocketClient client = new EmptyClient(new URI("ws://localhost:8887"), new Draft_10());
+		WebSocketClient client = new EmptyClient(new URI("ws://localhost:8887"), new Draft_17());
 		client.connect();
 	}
 }
