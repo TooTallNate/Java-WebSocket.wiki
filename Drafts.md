@@ -16,6 +16,7 @@ the used Draft(s) will show up in the console(std::out).
 ### Draft10
 `Draft10` implements [Hybi 10](http://tools.ietf.org/id/draft-ietf-hybi-thewebsocketprotocol-10.txt).
 This draft is supported by **Chrome15** and **Firefox6-9**.
+You should no longer relay on this drafts since it is deprecated and not supported by current browsers! [Why Chrome dropped WebSocket backwards compatibility](http://blog.chromium.org/2011/08/new-websocket-protocol-secure-and.html).
 
 ### Draft17
 `Draft17` implements [Hybi 17](http://tools.ietf.org/id/draft-ietf-hybi-thewebsocketprotocol-17.txt)/[RFC 6455](http://tools.ietf.org/html/rfc6455) and is currently supported by **Chrome16+** and **IE10**.<br>
