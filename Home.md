@@ -8,7 +8,7 @@ These methods are
 - onMessage
 - onClose
 - onError
-
+- onStart (just for the server)
 
 
 
@@ -47,6 +47,12 @@ public class SimpleServer extends WebSocketServer {
 		System.err.println("an error occured on connection " + conn.getRemoteSocketAddress()  + ":" + ex);
 	}
 	
+	@Override
+	public void onStart() {
+		System.out.println("server started successfully");
+	}
+
+
 	public static void main(String[] args) {
 		String host = "localhost";
 		int port = 8887;
