@@ -1,6 +1,6 @@
 # Introduction
 
-You can use websocket through a http proxy.
+You can use a websocket through a http proxy.
 
 # Example
 
