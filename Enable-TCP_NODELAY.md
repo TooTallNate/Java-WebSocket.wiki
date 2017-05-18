@@ -26,7 +26,7 @@ To enable TCP_NODELAY for the websocket client you have to use the setter provid
 
 E.g. using the example class ExampleClient.
 ```java
-ExampleClient c = new ExampleClient( new URI( "ws://localhost:8887" ), new Draft_17() );
+ExampleClient c = new ExampleClient( new URI( "ws://localhost:8887" ), new Draft_6455() );
 c.setTcpNoDelay( true );
 c.connect();
 ```
