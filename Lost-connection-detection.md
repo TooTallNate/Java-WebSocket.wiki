@@ -4,6 +4,8 @@ Lost connection detection (I know Germans come up with the best names!) is a fea
 
 # How does it work
 
+For detection a lost connection we use a [heartbeat](https://en.wikipedia.org/wiki/Heartbeat_(computing)) implementation.
+
 The detection works as following:
 
 Your endpoint (e.g. server) is sending a ping to the connected endpoints (e.g. clients) in a specific interval (default: 60 seconds).
