@@ -3,7 +3,7 @@ Frames can be parts or all of a text or binary data message that is sent from a 
 
 ### TextFrame
 
-This class is an implementation of a frame specified by [section 5.6](https://tools.ietf.org/html/rfc6455#section-5.6) and is a specific implementation of a DataFrame.
+This class is an implementation of a frame specified by [section 5.6](https://tools.ietf.org/html/rfc6455#section-5.6) and is a specific implementation of a [DataFrame](#DataFrame).
 
 This frame should be used if the "Payload data" is text data encoded as UTF-8.
 
@@ -11,35 +11,35 @@ This frame is valid if the payload is a valid UTF-8 sequence.
 
 ### BinaryFrame
 
-This class is an implementation of a frame specified by [section 5.6](https://tools.ietf.org/html/rfc6455#section-5.6) and is a specific implementation of a DataFrame.
+This class is an implementation of a frame specified by [section 5.6](https://tools.ietf.org/html/rfc6455#section-5.6) and is a specific implementation of a [DataFrame](#DataFrame).
 This frame is should be used if the "Payload data" is arbitrary binary data whose interpretation is solely up to the application layer.
 
 There are no currently no specific validations implemented for this frame.
 
 ### ContinuousFrame
 
-This class is an implementation of a frame specified by [section 5.2](https://tools.ietf.org/html/rfc6455#section-5.2) and is a specific implementation of a Dataframe.
+This class is an implementation of a frame specified by [section 5.2](https://tools.ietf.org/html/rfc6455#section-5.2) and is a specific implementation of a [DataFrame](#DataFrame).
 This class is mostly used internally for fragmented frames.
 
 There are no currently no specific validations implemented for this frame.
 
 ### CloseFrame
 
-This class is an implementation of a frame specified by [section 5.5.1](https://tools.ietf.org/html/rfc6455#section-5.5.1) and is a specific implementation of a ControlFrame.
+This class is an implementation of a frame specified by [section 5.5.1](https://tools.ietf.org/html/rfc6455#section-5.5.1) and is a specific implementation of a [ControlFrame](#ControlFrame).
 This class is mostly used internally for handling the closing of a connection.
 
 This frame is valid, if the close code as well as the reason is valid.
 
 ### PingFrame
 
-This class is an implementation of a frame specified by [section 5.5.2](https://tools.ietf.org/html/rfc6455#section-5.5.2) and is a specific implementation of a ControlFrame.
+This class is an implementation of a frame specified by [section 5.5.2](https://tools.ietf.org/html/rfc6455#section-5.5.2) and is a specific implementation of a [ControlFrame](#ControlFrame).
 
 There are no currently no specific validations implemented for this frame.
 
 ### PongFrame 
 
-This class is an implementation of a frame specified by [section 5.5.3](https://tools.ietf.org/html/rfc6455#section-5.5.3) and is a specific implementation of a ControlFrame.
-It contains an additional constructor to create a response for a PingFrame.
+This class is an implementation of a frame specified by [section 5.5.3](https://tools.ietf.org/html/rfc6455#section-5.5.3) and is a specific implementation of a [ControlFrame](#ControlFrame).
+It contains an additional constructor to create a response for a [PingFrame](#PingFrame).
 
 There are no currently no specific validations implemented for this frame.
 
@@ -84,7 +84,7 @@ This interface provides the layout of a frame.
 
 ### FramedataImpl1 
 
-This class implements all the methods specified by the interface Framedata and provides also setters for these values.
+This class implements all the methods specified by the interface [Framedata](#Framedata) and provides also setters for these values.
 
 It also implements a static method to get a specific frame for a supplied opcode.
 E.g.:
