@@ -20,6 +20,9 @@ If this is not the case, it will close the connection to the client assuming the
 
 The detection works both ways, so the client is also able to detect a lost connection to the server.
 
+
+This feature takes advantage of the specification in [section 5.5.2](https://tools.ietf.org/html/rfc6455#section-5.5.2) that a endpoint SHOULD respond with Pong frame as soon as is practical.
+
 # Example
 
 The method to change the interval is `setConnectionLostTimeout()`, both for the server and the client.
