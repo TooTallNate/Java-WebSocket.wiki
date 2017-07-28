@@ -105,8 +105,12 @@ public class EmptyClient extends WebSocketClient {
 	}
 
 	public static void main(String[] args) throws URISyntaxException {		
-		WebSocketClient client = new EmptyClient(new URI("ws://localhost:8887"), new Draft_6455());
+		WebSocketClient client = new EmptyClient(new URI("ws://localhost:8887"));
 		client.connect();
 	}
 }
 ```
+
+To connect to a server with a normal signed certificate, you can do it this way as well!
+
+If you are using a self signed certificate, take a look at the SSLClientExample.java.
