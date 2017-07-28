@@ -112,5 +112,8 @@ public class EmptyClient extends WebSocketClient {
 ```
 
 To connect to a server with a normal signed certificate, you can do it this way as well!
+```java
+ExampleClient c = new ExampleClient( new URI( "wss://echo.websocket.org" ) )
+```
 
 If you are using a self signed certificate, take a look at the SSLClientExample.java.
