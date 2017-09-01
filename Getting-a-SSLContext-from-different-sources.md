@@ -8,14 +8,10 @@ To secure your connection, e.g. to use a websocket-connection on a https site, y
 
 ```java
 SSLContext sslContext = <method>;
-if (sslContext != null) {
-    setWebSocketFactory(new DefaultSSLWebSocketServerFactory(sslContext));
-}
+setWebSocketFactory(new DefaultSSLWebSocketServerFactory(sslContext));
 ```
 
 Please choose from one of the following examples provided.
-
-I (marci4) check for `null` just because this indicates that there was an error creating an `SSLContext`.
 
 If you found another way to implement this, feel free to share it with us.
 
@@ -54,7 +50,7 @@ private SSLContext getSSLConextFromKeystore() {
         sslContext = SSLContext.getInstance("TLS");
         sslContext.init(kmf.getKeyManagers(), tmf.getTrustManagers(), null);
     } catch (KeyStoreException | IOException | CertificateException | NoSuchAlgorithmException | KeyManagementException | UnrecoverableKeyException e) {
-        return null;
+       throw new IllegalArgumentException();
     }
     return sslContext;
 }
@@ -100,7 +96,7 @@ private SSLContext getSSLContextFromLetsEncrypt() {
 
         context.init(km, null, null);
     } catch (IOException | KeyManagementException | KeyStoreException | InvalidKeySpecException | UnrecoverableKeyException | NoSuchAlgorithmException | CertificateException e) {
-        return null;
+        throw new IllegalArgumentException();
     }        
     return context;
 }
