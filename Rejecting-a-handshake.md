@@ -4,9 +4,9 @@ It is possible to reject the handshake as a server to make sure specific additio
 
 # Reject a handshake
 
-If you want to reject a handshake, you have to override the method `onWebsocketHandshakeReceivedAsServer()`.
+If you want to reject a handshake, you have to override the method `onWebsocketHandshakeReceivedAsServer()` in your WebSocketServer class.
 
-In this method you have to throw an `InvalidDataException` to indicate that this handshake should be rejected
+In this method you have to throw an `InvalidDataException` to indicate that this handshake should be rejected.
 
 ```java
 @Override
