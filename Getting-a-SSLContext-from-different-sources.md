@@ -25,9 +25,10 @@ _Please adjust the variables `keystore`, `storePassword` and `keyPassword` accor
 
 ```java
 /**
-* Method which returns a SSLContext from a keystore or null if an exception occurred
+* Method which returns a SSLContext from a keystore or IllegalArgumentException on error
 *
-* @return a valid SSLContext or null if an error occurred
+* @return a valid SSLContext
+* @throws IllegalArgumentException when some exception occurred 
 */
 private SSLContext getSSLConextFromKeystore() {
     // load up the key store
@@ -67,9 +68,10 @@ _Please adjust the variables `pathTo` and `keyPassword` accordingly._
 
 ```java
 /**
-* Method which returns a SSLContext from a Let's encrypt or null if an exception occurred
+* Method which returns a SSLContext from a Let's encrypt or IllegalArgumentException on error
 *
-* @return a valid SSLContext or null if an error occurred
+* @return a valid SSLContext
+* @throws IllegalArgumentException when some exception occurred 
 */
 private SSLContext getSSLContextFromLetsEncrypt() {
     SSLContext context;
@@ -118,5 +120,45 @@ protected static X509Certificate generateCertificateFromDER(byte[] certBytes) th
     CertificateFactory factory = CertificateFactory.getInstance("X.509");
 
     return (X509Certificate) factory.generateCertificate(new ByteArrayInputStream(certBytes));
+}
+```
+
+# Getting a SSLContext using a keystore on Android 
+
+This code is adjusted to the Android keystore system.
+
+```java
+/**
+* Method which returns a SSLContext from a keystore on Android or IllegalArgumentException on error
+*
+* @return a valid SSLContext
+* @throws IllegalArgumentException when some exception occurred 
+*/
+private SSLContext getSSLConextFromAndroidKeystore() {
+    // load up the key store
+    String storePassword = "storePassword";
+    String keyPassword = "keyPassword";
+
+    KeyStore ks;
+    SSLContext sslContext;
+    try {
+         KeyStore keystore = KeyStore.getInstance("BKS");
+         InputStream in = getResources().openRawResource(R.raw.keystore);
+         try {
+             keystore.load(in, storePassword.toCharArray());
+         } finally {
+             in.close();
+         }
+         KeyManagerFactory keyManagerFactory = KeyManagerFactory.getInstance("X509");
+         keyManagerFactory.init(keystore, keyPassword .toCharArray());
+         TrustManagerFactory tmf = TrustManagerFactory.getInstance("X509");
+         tmf.init(keystore);
+
+         sslContext = SSLContext.getInstance("TLS");
+         sslContext.init(keyManagerFactory.getKeyManagers(), tmf.getTrustManagers(), null);
+    } catch (KeyStoreException | IOException | CertificateException | NoSuchAlgorithmException | KeyManagementException | UnrecoverableKeyException e) {
+       throw new IllegalArgumentException();
+    }
+    return sslContext;
 }
 ```
