@@ -17,3 +17,7 @@ the used Draft(s) will show up in the console(std::out).
 `Draft_6455` implements [RFC 6455](http://tools.ietf.org/html/rfc6455).
 Since this protocol version made it into an RFC state it is expected to last longer than a month.<br>
 **This is the recommended draft!**
+
+## Important note
+If you extend from `Draft_6455` or develop your own draft, you **MUST** overwrite the following methods:
+`hashCode()`, `equals()` and `copyInstance()`
