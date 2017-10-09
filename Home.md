@@ -43,6 +43,11 @@ public class SimpleServer extends WebSocketServer {
 	}
 
 	@Override
+	public void onMessage( WebSocket conn, ByteBuffer message ) {
+		System.out.println("received ByteBuffer from "	+ conn.getRemoteSocketAddress());
+	}
+
+	@Override
 	public void onError(WebSocket conn, Exception ex) {
 		System.err.println("an error occured on connection " + conn.getRemoteSocketAddress()  + ":" + ex);
 	}
@@ -97,6 +102,11 @@ public class EmptyClient extends WebSocketClient {
 	@Override
 	public void onMessage(String message) {
 		System.out.println("received message: " + message);
+	}
+
+	@Override
+	public void onMessage(ByteBuffer message) {
+		System.out.println("received ByteBuffer);
 	}
 
 	@Override
