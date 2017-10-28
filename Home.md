@@ -106,7 +106,7 @@ public class EmptyClient extends WebSocketClient {
 
 	@Override
 	public void onMessage(ByteBuffer message) {
-		System.out.println("received ByteBuffer);
+		System.out.println("received ByteBuffer");
 	}
 
 	@Override
