@@ -18,7 +18,7 @@ package org.java_websocket.drafts;
 import org.java_websocket.exceptions.InvalidHandshakeException;
 import org.java_websocket.handshake.*;
 
-public class Draft_OCPP16 extends Draft_17 {
+public class Draft_OCPP16 extends Draft_6455 {
 
     @Override
     public HandshakeState acceptHandshakeAsServer(ClientHandshake handshakedata) throws InvalidHandshakeException {
