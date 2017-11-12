@@ -1,9 +1,10 @@
 # Overview
+* [How to set up a server](#how-to-set-up-a-server)
 * [Trust a self signed certificate](#trust-a-self-signed-certificate)
-* [Debugging SSL/TLS Connections](debugging-ssltls-connections)
-* [WSS on Android](wss-on-android)
-* [Handshake error on Android](handshake-error-on-android)
-* [Allow specific cipher suites/protocols](allow-specific-cipher-suitesprotocols)
+* [Debugging SSL/TLS Connections](#debugging-ssltls-connections)
+* [WSS on Android](#wss-on-android)
+* [Handshake error on Android](#handshake-error-on-android)
+* [Allow specific cipher suites/protocols](#allow-specific-cipher-suitesprotocols)
 
 ## How to set up a server
 
