@@ -5,6 +5,8 @@
 If you do not have a valid certificate in place then you will have to create a self signed one. Browsers will simply refuse the connection in case of a bad certificate and will not ask the user to accept it. So the first step will be to make a browser to accept your self signed certificate. ( https://bugzilla.mozilla.org/show_bug.cgi?id=594502 ).  
 If the websocket server url is wss://localhost:8000 visit the url https://localhost:8000 with your browser. The browser will recognize the handshake and allow you to accept the certificate. This technique is also demonstrated in this [video](http://www.youtube.com/watch?v=F8lBdfAZPkU).
 ## Handshake error on Android
+
+SSL on Android is always a bit buggy. If you have the following issue, this may help you!
 ```java
 javax.net.ssl.SSLHandshakeException: Handshake failed
     at com.android.org.conscrypt.OpenSSLSocketImpl.startHandshake(OpenSSLSocketImpl.java:429)
@@ -18,3 +20,4 @@ error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER (external/bori
     at com.android.org.conscrypt.OpenSSLSocketImpl.startHandshake(OpenSSLSocketImpl.java:357)
 	... 4 more
 ```
+This issue is known and it is recommended to remove the protocol `SSLv3` for your websocket! (See SSLServerCustomWebsocketFactoryExample)
