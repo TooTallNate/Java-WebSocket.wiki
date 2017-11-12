@@ -1,5 +1,6 @@
 # Overview
 * [Trust a self signed certificate](#trust-a-self-signed-certificate)
+* [WSS on Android](wss-on-android)
 * [Handshake error on Android](handshake-error-on-android)
 * [Allow specific cipher suites/protocols](allow-specific-cipher-suitesprotocols)
 
@@ -9,7 +10,7 @@ If the websocket server url is wss://localhost:8000 visit the url https://localh
 
 ## WSS on Android
 
-If you want to use wss on the android platfrom you should take a look at [this](http://blog.antoine.li/2010/10/22/android-trusting-ssl-certificates/).
+If you want to use wss on the android platfrom you should take a look at [this](http://blog.antoine.li/2010/10/22/android-trusting-ssl-certificates/) and [this](https://github.com/TooTallNate/Java-WebSocket/wiki/Getting-a-SSLContext-from-different-sources#getting-a-sslcontext-using-a-keystore-on-android).
 
 ## Allow specific cipher suites/protocols
 
