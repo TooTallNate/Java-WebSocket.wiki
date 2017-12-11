@@ -1,11 +1,5 @@
 # Overview
 
-### DefaultSSLWebSocketServerFactory
-Unknown
-
-### DefaultWebSocketServerFactory
-Unknown
-
 ### WebSocketServer
 
 Both the websocket *client* and the *server* use nio although their architecture is quite different. While the client only uses one thread to perform the read the write operations and the event delivery the server performs those operations multithreaded:
