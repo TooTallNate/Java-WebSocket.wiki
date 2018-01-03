@@ -17,7 +17,7 @@ If you only wanna allow a specific Sec-WebSocket-Protocol and terminate the conn
 Draft_6455 draft_ocppOnly = new Draft_6455(Collections.<IExtension>emptyList(), Collections.<IProtocol>singletonList(new Protocol("ocpp2.0")));
 ```
 
-This draft allows only the Sec-WebSocket-Protocol "ocpp2.0".
+This draft allows **only** the Sec-WebSocket-Protocol "ocpp2.0".
 
 If you also wanna have a fallback or apply more then one Sec-WebSocket-Protocol, you have to use the constructor like this.
 
