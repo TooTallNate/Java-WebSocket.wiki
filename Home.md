@@ -130,3 +130,7 @@ ExampleClient c = new ExampleClient( new URI( "wss://echo.websocket.org" ) )
 ```
 
 If you are using a self signed certificate, take a look at the SSLClientExample.java.
+
+## Additional Examples
+
+You can find additional examples [here](https://github.com/TooTallNate/Java-WebSocket/tree/master/src/main/example).
