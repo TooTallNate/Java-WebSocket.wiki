@@ -52,7 +52,7 @@ public void onClose( WebSocket conn, int code, String reason, boolean remote ) {
 }
 ```
 
-This example will produce the following command line:
+This example will produce the following command line printout:
 `ID 1337 has left the room!`
 
 
