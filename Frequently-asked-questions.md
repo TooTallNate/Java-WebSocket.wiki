@@ -1,4 +1,5 @@
 # Overview
+* [I am having problems with secure websockets (wss). What should I do?](https://github.com/TooTallNate/Java-WebSocket/wiki/FAQ:-Secure-WebSockets)
 * [I'm getting the exception `WebsocketNotConnectedException`. What should I do?](#im-getting-the-exception-websocketnotconnectedexception-what-should-i-do)
 * [How can I add additional headers to my WebSocketClient connection?](#how-can-i-add-additional-headers-to-my-websocketclient-connection)
 * [How can I add additional headers to my WebSocketServer response?](#how-can-i-add-additional-headers-to-my-websocketserver-response)
