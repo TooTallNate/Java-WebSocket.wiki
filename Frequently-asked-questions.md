@@ -1,4 +1,9 @@
+# Overview
+* [I'm getting the exception `WebsocketNotConnectedException`. What should I do?](#im-getting-the-exception-websocketnotconnectedexception-what-should-i-do)
+* [How can I add additional headers to my WebSocketClient connection?](#how-can-i-add-additional-headers-to-my-websocketclient-connection)
+* [How can I add additional headers to my WebSocketServer response?](#how-can-i-add-additional-headers-to-my-websocketserver-response)
 
+# Questions
 #### I'm getting the exception `WebsocketNotConnectedException`. What should I do?
 
 This exception indicates that the connection is not yet established. Due to that reason you are not allowed to send any message to the other endpoint.
