@@ -1,5 +1,12 @@
-# Overview
+# Interesting wiki pages which might help you
 * [I am having problems with secure websockets (wss). What should I do?](https://github.com/TooTallNate/Java-WebSocket/wiki/FAQ:-Secure-WebSockets)
+* [How can I enable SO_REUSEADDR?](https://github.com/TooTallNate/Java-WebSocket/wiki/Enable-SO_REUSEADDR)
+* [How can I enable TCP_NODELAY?](https://github.com/TooTallNate/Java-WebSocket/wiki/Enable-TCP_NODELAY)
+* [How can I attach custom data to a WebSocket?](https://github.com/TooTallNate/Java-WebSocket/wiki/Attaching-data)
+* [How can I reject a handshake as a server?](https://github.com/TooTallNate/Java-WebSocket/wiki/Rejecting-a-handshake)
+* [How can I use a Sec-WebSocket-Protocol?](https://github.com/TooTallNate/Java-WebSocket/wiki/Specifing-a-Sec-WebSocket-Protocol)
+
+# Question overview
 * [I'm getting the exception `WebsocketNotConnectedException`. What should I do?](#im-getting-the-exception-websocketnotconnectedexception-what-should-i-do)
 * [How can I add additional headers to my WebSocketClient connection?](#how-can-i-add-additional-headers-to-my-websocketclient-connection)
 * [How can I add additional headers to my WebSocketServer response?](#how-can-i-add-additional-headers-to-my-websocketserver-response)
