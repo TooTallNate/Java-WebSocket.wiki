@@ -1,0 +1,13 @@
+
+#### I'm getting the exception `WebsocketNotConnectedException`. What should I do?
+
+This exception indicates that the connection is not yet established. Due to that reason you are not allowed to send any message to the other endpoint.
+You can do one of two things to avoid this exception:
+1. Check, if the connection is open and ready to send messages with `isOpen()` 
+2. Use the blocking method `connectBlocking()`, which is blocking till a connection is established (or an error occurred)
+
+#### How can I add additional headers to my WebSocketClient connection?
+
+You can add additional headers (like Origin or Cookie) to your handshake, please check out this example [here](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/example/CustomHeaderClientExample.java).
+
+Right now we do not support additional header on the WebSocketServer side. If you need such a feature, please open an issue for that!
