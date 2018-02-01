@@ -10,4 +10,6 @@ You can do one of two things to avoid this exception:
 
 You can add additional headers (like `Origin` or `Cookie`) to your handshake, please check out this example [here](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/example/CustomHeaderClientExample.java).
 
-Right now we do not support additional header on the WebSocketServer side. If you need such a feature, please open an issue for that!
+#### How can I add additional headers to my WebSocketServer response?
+
+You can add additional headers (like `Access-Control-Allow-Origin`) to your handshake, please check out this example [here](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/example/ServerAdditionalHeaderExample.java).
