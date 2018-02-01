@@ -8,6 +8,6 @@ You can do one of two things to avoid this exception:
 
 #### How can I add additional headers to my WebSocketClient connection?
 
-You can add additional headers (like Origin or Cookie) to your handshake, please check out this example [here](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/example/CustomHeaderClientExample.java).
+You can add additional headers (like `Origin` or `Cookie`) to your handshake, please check out this example [here](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/example/CustomHeaderClientExample.java).
 
 Right now we do not support additional header on the WebSocketServer side. If you need such a feature, please open an issue for that!
