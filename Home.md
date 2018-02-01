@@ -10,7 +10,9 @@ These methods are
 - onError
 - onStart (just for the server)
 
+## FAQ
 
+If you have any questions, please check out the [FAQ](https://github.com/TooTallNate/Java-WebSocket/wiki/Frequently-asked-questions)-page.
 
 ## Server Example
 
