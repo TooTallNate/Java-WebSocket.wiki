@@ -1,6 +1,6 @@
 # Introduction
 
-Using Java-Websocket is very similar to using [javascript websockets](http://dev.w3.org/html5/websockets/#the-websocket-interface): You simply take the client or the server class and override its abstract methods by putting your appilication logic in place.
+Using Java-Websocket is very similar to using [javascript websockets](https://html.spec.whatwg.org/multipage/web-sockets.html#network): You simply take the client or the server class and override its abstract methods by putting your appilication logic in place.
 
 These methods are
 
