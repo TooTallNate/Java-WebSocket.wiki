@@ -7,6 +7,7 @@ This library starts a number of threads, which are explained in the following se
 A WebSocketClient starts the following threads:
 * `WebSocketTimer` - Timer for the lost connection detection
 * `WebSocketWriteThread-*`- Thread to write the messages to the other endpoint
+* `WebSocketConnectReadThread-*` - Thread to connect and read the messages from the other endpoint
 
 # Thread spawned by the WebSocketServer
 
