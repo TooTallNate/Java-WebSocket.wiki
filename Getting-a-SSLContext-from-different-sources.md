@@ -64,6 +64,9 @@ private SSLContext getSSLConextFromKeystore() {
 
 Credits to Ryan on [stackoverflow.com](http://stackoverflow.com/a/12514888) for sharing his code. I (marci4) modified it a bit for my needs!
 
+
+**WARNING: You may have to include the current chain for the certificate!**
+
 _Please adjust the variables `pathTo` and `keyPassword` accordingly._
 
 ```java
