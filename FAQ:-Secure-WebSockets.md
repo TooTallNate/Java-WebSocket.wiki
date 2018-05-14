@@ -5,7 +5,7 @@
 * [WSS on Android](#wss-on-android)
 * [Handshake error on Android](#handshake-error-on-android)
 * [Allow specific cipher suites/protocols](#allow-specific-cipher-suitesprotocols)
-* [SSLHandshakeException for WSS with Let's Encrypt certificate](#sslhandshakeexception-for-wss-with-lets-encrypt-certificate)
+* [SSLHandshakeException with Let's Encrypt certificate](#sslhandshakeexception-with-lets-encrypt-certificate)
 
 ## How to set up a server
 
@@ -47,7 +47,7 @@ error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER (external/bori
 ```
 This issue is known and it is recommended to remove the protocol `SSLv3` for your websocket! (See [SSLServerCustomWebsocketFactoryExample](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/example/SSLServerCustomWebsocketFactoryExample.java))
 
-## SSLHandshakeException for WSS with Let's Encrypt certificate
+## SSLHandshakeException with Let's Encrypt certificate
 
 Java requires the full certificate chain for a Let's Encrypt certificate.
 
