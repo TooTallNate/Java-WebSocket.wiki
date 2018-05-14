@@ -5,6 +5,7 @@
 * [WSS on Android](#wss-on-android)
 * [Handshake error on Android](#handshake-error-on-android)
 * [Allow specific cipher suites/protocols](#allow-specific-cipher-suitesprotocols)
+* [SSLHandshakeException for WSS with Let's Encrypt certificate](#sslhandshakeexception-for-wss-with-lets-encrypt-certificate)
 
 ## How to set up a server
 
@@ -45,3 +46,14 @@ error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER (external/bori
 	... 4 more
 ```
 This issue is known and it is recommended to remove the protocol `SSLv3` for your websocket! (See [SSLServerCustomWebsocketFactoryExample](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/example/SSLServerCustomWebsocketFactoryExample.java))
+
+## SSLHandshakeException for WSS with Let's Encrypt certificate
+
+Java requires the full certificate chain for a Let's Encrypt certificate.
+
+This chain is missing, if you get an exception like this while you try to connect to the server:
+```java
+javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+```
+
+The server just has to include the chain certificate and the issue should be solved (see also [#706](https://github.com/TooTallNate/Java-WebSocket/issues/706))
