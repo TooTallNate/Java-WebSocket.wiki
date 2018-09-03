@@ -15,5 +15,5 @@ The *selector* and the *worker thread* communicate over queues. There is the *de
 
 The cycle *decoding circle* is: The *selector thread* takes a unused buffer from the "buffer queue" and put data from a read ready channel into it and puts it into the *decoding queue*. A *workers thread* takes the websocket out of that queue and consumes all of the assigned buffers content. After that it put the buffer back into the *buffer queue* so that it can be reused.
 
-The behavior in terms of performance can be controlled by choosing the number of *woker threads* the number and size of buffers in the *buffer queue* and the size of the channels internal buffers.In the future there will be ways you can set those parameters at will.
+The behavior in terms of performance can be controlled by choosing the number of *worker threads* the number and size of buffers in the *buffer queue* and the size of the channels internal buffers.In the future there will be ways you can set those parameters at will.
 
