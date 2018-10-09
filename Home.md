@@ -78,6 +78,7 @@ public class SimpleServer extends WebSocketServer {
 ```java
 import java.net.URI;
 import java.net.URISyntaxException;
+import java.nio.ByteBuffer;
 
 import org.java_websocket.client.WebSocketClient;
 import org.java_websocket.drafts.Draft;
