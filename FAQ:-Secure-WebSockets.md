@@ -20,7 +20,7 @@ If you are having a problem with a certificate please take a look at [this](http
 
 ## WSS on Android
 
-If you want to use wss on the android platfrom you should take a look at [this](http://blog.antoine.li/2010/10/22/android-trusting-ssl-certificates/) and [this](https://github.com/TooTallNate/Java-WebSocket/wiki/Getting-a-SSLContext-from-different-sources#getting-a-sslcontext-using-a-keystore-on-android).
+If you want to use wss on the android platfrom you should take a look at [this](https://github.com/TooTallNate/Java-WebSocket/wiki/Getting-a-SSLContext-from-different-sources#getting-a-sslcontext-using-a-keystore-on-android).
 
 ## Allow specific cipher suites/protocols
 
