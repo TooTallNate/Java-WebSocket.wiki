@@ -6,7 +6,6 @@
 * [] All closed issues have a label and a correct milestone
 * [] All merged pull requests have a label and a correct milestone
 * [] Ensure that the documentation (readme) is up to date
-* [] Update the Changelog
 
 # Release
 * [] Push to maven central
