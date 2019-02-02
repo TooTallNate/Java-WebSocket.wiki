@@ -12,6 +12,7 @@
 * [] Push to maven central
 
 # After the release
+* [] Update Changelog.md
 * [] Setup the Github release with the pushed jars from maven
 * [] Force an update for the javadoc view
 * [] Update pom.xml version to the next snapshot version
