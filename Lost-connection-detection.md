@@ -4,22 +4,16 @@ Lost connection detection (I know Germans come up with the best names!) is a fea
 
 # How does it work
 
-For detection a lost connection we use a [heartbeat](https://en.wikipedia.org/wiki/Heartbeat_(computing)) implementation.
+To detect lost connections, we use a [heartbeat](https://en.wikipedia.org/wiki/Heartbeat_(computing)) implementation.
 
-The detection works as following:
+The detection runs at a specified interval (default: 60 seconds), and performs the following actions for all connected
+endpoints:
 
-Your endpoint (e.g. server) is sending a ping to the connected endpoints (e.g. clients) in a specific interval (default: 60 seconds).
+* Disconnects the endpoint if it has not sent a pong recently enough. Endpoints are given 1.5x the
+  interval to reply with a pong. So if the interval is 60 seconds, endpoints are given 90 seconds to respond.
+* Sends a ping to the endpoint
 
-In the next interval the server first checks if he recieved a pong response from the client.
-
-If this is the case, it will send a new ping to the client.
-
-If this is not the case, it will close the connection to the client assuming the connection got lost!
-
-
-
-The detection works both ways, so the client is also able to detect a lost connection to the server.
-
+The detection works both ways, so the server can detect lost clients, and the client can detect a lost connection to the server.
 
 This feature takes advantage of the specification in [section 5.5.2](https://tools.ietf.org/html/rfc6455#section-5.5.2) that a endpoint SHOULD respond to a Ping frame with Pong frame as soon as is practical.
 
