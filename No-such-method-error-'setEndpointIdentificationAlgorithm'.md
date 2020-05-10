@@ -23,7 +23,6 @@ at java.lang.Thread.run(Thread.java:831)
 If you want to target Android API lower 24, you should do the following:
 
 * Override `protected void onSetSSLParameters(SSLParameters sslParameters)` to not call `setEndpointIdentificationAlgorithm()`
-** Simple not call super and leave the implementation empty.
 * Perform the hostname validation after you connected to the server (check out [this example code](https://github.com/TooTallNate/Java-WebSocket/wiki/Verify-hostname-after-handshake))
 
 
