@@ -7,12 +7,18 @@ Please take a look at the offical documentation of [SLF4J](https://www.slf4j.org
 ## Example
 
 ### Add the simple logger to your project
+
+Maven:
 ```xml
 <dependency>
   <groupId>org.slf4j</groupId>
   <artifactId>slf4j-simple</artifactId>
   <version>1.7.25</version>
 </dependency>
+```
+Gradle:
+```gradle
+implementation group: 'org.slf4j', name: 'slf4j-simple', version: '1.7.25'
 ```
 
 ### Use the example configuration
