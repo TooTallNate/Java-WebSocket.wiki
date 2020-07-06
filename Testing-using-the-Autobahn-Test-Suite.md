@@ -1,6 +1,6 @@
 You will need to install the test suite from
 
-[http://autobahn.ws/](http://autobahn.ws/)
+[https://github.com/crossbario/autobahn-testsuite](https://github.com/crossbario/autobahn-testsuite)
 
 and the use the following classes from the example folder
 
