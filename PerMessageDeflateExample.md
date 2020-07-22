@@ -1,0 +1,2 @@
+Enable the extension with reference to both a server and client example as follow:
+[PerMessageDeflateExample](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/example/PerMessageDeflateExample.java)
