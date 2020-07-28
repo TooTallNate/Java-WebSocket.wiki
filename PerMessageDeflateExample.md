@@ -1,13 +1,16 @@
-###Introduction###
+# Introduction
+
 Enable the extension with reference to both a server and client example as follow:
 [PerMessageDeflateExample](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/example/PerMessageDeflateExample.java)<b>
 
-###How does it work###
+# How does it work
+
 [WebSocket Per-Message Compression Extension](https://tools.ietf.org/html/rfc7692#section-4)<b>
 
 [Extension Negotiation](https://tools.ietf.org/html/rfc7692#section-5)
 
-###Example###
+# Example
+
 1.1  DeflateClient: <b> 
     
 ```
