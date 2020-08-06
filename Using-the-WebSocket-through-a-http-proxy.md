@@ -13,17 +13,14 @@ The following example was provided by [shuckc](https://github.com/TooTallNate/Ja
 
         Proxy proxy = new Proxy( Proxy.Type.HTTP, new InetSocketAddress( "proxy.corporate.com", 2128) );
 
-        Socket proxySocket = new Socket(proxy);
-        String host = serverUri.getHost();
-        int port = serverUri.getPort();
-        proxySocket.connect(new InetSocketAddress(host, port));
+        chatclient.setProxy( proxy );
 
         SSLContext sslContext = null;
         sslContext = SSLContext.getInstance( "TLS" );
         sslContext.init( null, null, null );
 
         SSLSocketFactory factory = sslContext.getSocketFactory();
-        chatclient.setSocket( factory.createSocket(proxySocket, host, port, true) );
+        chatclient.setSocketFactory( factory );
         chatclient.connectBlocking();
 
         BufferedReader reader = new BufferedReader( new InputStreamReader( System.in ) );
