@@ -22,6 +22,8 @@ If you are having a problem with a certificate please take a look at [this](http
 
 If you want to use wss on the android platfrom you should take a look at [this](https://github.com/TooTallNate/Java-WebSocket/wiki/Getting-a-SSLContext-from-different-sources#getting-a-sslcontext-using-a-keystore-on-android).
 
+There is some additional info for generating certificates here: [#1410](https://github.com/TooTallNate/Java-WebSocket/issues/1410#issuecomment-2106903206).
+
 ## Allow specific cipher suites/protocols
 
 This lib allows you to use specific cipher suites/protocols for your connection.
