@@ -1,5 +1,4 @@
 # Test phase
-* [ ] Setup regression test 
 * [ ] Run manual autobahn testsuite against the server
 
 # Pre-Release
