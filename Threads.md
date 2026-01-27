@@ -11,7 +11,7 @@ A WebSocketClient starts the following threads:
 
 # Thread spawned by the WebSocketServer
 
-A WebSocketServerstarts the following threads:
+A WebSocketServer starts the following threads:
 * `WebSocketTimer` - Timer for the lost connection detection
 * `WebSocketWorker-*`- Thread for decoding incoming messages (number of threads depends on the number of decoders you are using)
 * `WebSocketSelector-*`- Thread in which the server selector is running
